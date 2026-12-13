@@ -1,9 +1,11 @@
 # Écran de la maison
 
-Tableau de bord pour un vieil iPad mini (iOS 12) : heure, météo de Montélimar, soleil et machines, listes de « Notre maison ».
+Version iPad (iOS 12) de l'appli « Notre maison » : même présentation, et on peut ajouter, cocher et modifier.
 
-- `index.html` : la page (compatible Safari 12).
+- `index.html` : l'appli pour Safari 12 (construite à partir de l'appli du téléphone).
 - `data.json` : les listes, **chiffrées** (AES-GCM). Sans le code secret, elles sont illisibles.
-- `outils/synchro.py` : prépare `data.json` à partir de l'appli.
+- `config.json` : la clé GitHub de l'iPad, chiffrée elle aussi.
+- `actions/` : les changements faits sur l'iPad, chiffrés, en attente de recopie vers l'appli.
+- `outils/` : scripts de la recopie horaire (`appliquer.py`, `synchro.py`).
 
-Sur l'iPad : appui de 3 secondes sur l'heure pour changer le code, double-tap pour recharger.
+Sur l'iPad : appui de 3 secondes sur l'heure pour changer le code.
